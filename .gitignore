@@ -1,0 +1,8 @@
+node_modules/
+.next/
+.vs/
+.env.local
+.env
+.env.*
+npm-debug.log*
+yarn-error.log*
